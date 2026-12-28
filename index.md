@@ -29,7 +29,8 @@ Supercomputing](http://www.gauss-centre.eu/gauss-centre/EN/Home/home_node.html)
 (GSC),
 [CINECA](http://www.hpc.cineca.it/content/about-us) (SCAI-ISCRA),
 [National Energy Research Scientific Computing Center](NERSC) (NERSC), 
-[PRACE](http://www.prace-ri.eu/), 
+[NHR Alliance](https://www.nhr-verein.de/nhr-alliance/),
+[PRACE/EuroHPC](https://www.eurohpc-ju.europa.eu/index_en),
 [XSEDE](https://www.xsede.org/),
 [von Neumann-Institut für Computing](http://www.john-von-neumann-institut.de/nic/DE/Home/home_node.html)
 (NIC).
@@ -37,7 +38,7 @@ Our simulations run on largest supercomputers
 including SuperMUC-NG at the [Leibniz Supercomputing Centre](https://www.lrz.de/english/) (LRZ) in Germany, and Blue Waters at the [National Center for Supercomputing Applications](http://www.ncsa.illinois.edu/) in the USA.
 {: .text-justify}
 
-This website is hosted at FSU Jena and supported also with fundings from ERC Starting grant BinGraSp-714626. 
+This website is maintained by FSU Jena and supported also with fundings from ERC Starting grant BinGraSp-714626. 
 
 ![DFG]({{site.baseurl}}/assets/images/logos/funding_DFG_small.png){: .galleryThumb}
 ![ERC]({{site.baseurl}}/assets/images/logos/funding_ERC_small.png){: .galleryThumb}
