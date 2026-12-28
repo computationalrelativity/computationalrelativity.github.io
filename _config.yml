@@ -1,0 +1,31 @@
+# Site settings. Restart `jekyll serve` after changing this file.
+title: Computational Relativity
+email: core@uni-jena.de
+description: CoRe collaboration website.
+
+# `url` and `baseurl` are left unset on purpose: GitHub Pages fills them in,
+# both for a project address (user.github.io/repo) and for a custom domain.
+
+markdown: kramdown
+include: ['_pages']
+plugins:
+  - jekyll-feed
+
+collections:
+  - team
+  - resources
+  - viz
+  - carousel
+
+# GitHub Pages defaults that would otherwise touch pages without front matter
+optional_front_matter:
+  enabled: false
+titles_from_headings:
+  enabled: false
+
+exclude:
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - _pages/gwdb-metadata-hyb.md

@@ -1,0 +1,14 @@
+---
+layout: page
+title: Resources
+permalink: /resources/
+---
+
+<p>Here you find links to useful code and data repositories that we develop.</p>
+
+{% for r in site.resources %}
+<section class="resource">
+<h2><a href="{% include link.html to=r.link %}" target="_blank" rel="noopener">{{ r.name }}</a></h2>
+<div>{{ r.content | markdownify }}</div>
+</section>
+{% endfor %}

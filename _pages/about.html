@@ -1,0 +1,11 @@
+---
+layout: page
+title: Team
+permalink: /team/
+---
+
+<ul class="team">
+{% for member in site.team %}
+<li><a href="{% include link.html to=member.link %}" title="{{ member.text | strip | escape }}"><img src="{{ member.image | prepend: '/' | relative_url }}" alt="{{ member.name }}-photo" loading="lazy"><strong>{{ member.name }}</strong></a><span>{{ member.institute }}</span></li>
+{% endfor %}
+</ul>

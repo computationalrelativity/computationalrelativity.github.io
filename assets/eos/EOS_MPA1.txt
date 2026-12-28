@@ -1,0 +1,20 @@
+#---------#
+#  MPA1   #
+#---------#
+
+#We list here the parameters required to build the Piecewise Polytropic EOS:
+
+#Threshold densities "rho" for different pieces:
+rho_th = [2.7170e-04, 8.1147e-04, 1.6191e-03]
+
+#Factors "a" to be added to ensure continuity of pressure first derivative between pieces:
+a = [1.1428e-02, 1.2818e-02, -4.5072e-02]
+
+#Internal energy
+e = [8.4377e-04, 1.8981e-03]
+
+#Polytropic constant "K" for different pieces
+K = [8.9493e-02, 2.5193e+06, 6.1760e+06, 7.5693e+04]
+
+#Polytropic indices "Gamma" for different pieces
+Gamma = [1.3569e+00, 3.4460e+00, 3.5720e+00, 2.8870e+00]

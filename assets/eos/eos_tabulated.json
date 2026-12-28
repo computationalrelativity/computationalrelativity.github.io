@@ -1,0 +1,39 @@
+{"data": [{
+"name": "SFHo",
+"type": "table",
+"ref":"Steiner and Hempel and Fischer, Astrophys.J. 774 (2013) 17",
+"rho135": [1.34e-03],
+"M_max_TOV": [2.058882],  
+"Mb_max_TOV": [2.457619],
+"M_max_Rot": [2.473178],
+"Mb_max_Rot": [2.912048]
+   }, {
+"name": "BHBlp",
+"type": "table",
+"ref":"Banik et al., Astrophys.J.Suppl. 214 (2014) no.2, 22",
+"rho135": [9.38e-4],
+"M_max_TOV": [2.100904],  
+"Mb_max_TOV": [2.462751],
+"M_max_Rot": [2.549901],
+"Mb_max_Rot": [2.961749]
+   }, {
+"name": "LS220",
+"type": "table",
+"ref":"Lattimer and Swesty, Nucl.Phys. A535 (1991) 331-376",
+"rho135": [1.16e-3],
+"M_max_TOV": [2.043796],  
+"Mb_max_TOV": [2.429123],
+"M_max_Rot": [2.451828],
+"Mb_max_Rot": [2.881334]
+   }, {
+"name": "DD2",
+"type": "table",
+"ref":"Typel et al., Phys.Rev. C81 (2010) 015803",
+"rho135": [9.27e-4],
+"M_max_TOV": [2.422658],  
+"Mb_max_TOV": [2.926458],
+"M_max_Rot": [2.955318],
+"Mb_max_Rot": [3.521266]
+    }]
+}
+

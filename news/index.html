@@ -1,0 +1,31 @@
+---
+layout: default
+title: News
+---
+<h1>News</h1>
+
+<div class="tools" data-news-tools hidden>
+  <div class="filters" role="group" aria-label="Category">
+    <button type="button" data-category="" aria-pressed="true">All</button>
+    <button type="button" data-category="Papers" aria-pressed="false">Papers</button>
+    <button type="button" data-category="CoRe-Database" aria-pressed="false">CoRe-Database</button>
+    <button type="button" data-category="Computing" aria-pressed="false">Computing</button>
+  </div>
+  <label class="search">Search <input type="search" data-news-search></label>
+</div>
+
+<p class="none" data-news-none hidden>No news match this search.</p>
+
+{% assign year = "" %}
+{% for post in site.posts %}
+{% assign post_year = post.date | date: "%Y" %}
+{% if post_year != year %}
+{% if year != "" %}</ul></section>{% endif %}
+{% assign year = post_year %}
+<section class="year"><h2>{{ year }}</h2><ul>
+{% endif %}
+<li data-categories="{{ post.categories | join: ' ' }}"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time><div><a href="{{ post.url | relative_url }}">{{ post.title }}</a><span class="tags">{{ post.tags | sort | join: ", " }}</span></div></li>
+{% endfor %}
+</ul></section>
+
+<p>Subscribe <a href="{{ '/feed.xml' | relative_url }}">via RSS</a></p>

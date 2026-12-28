@@ -1,0 +1,15 @@
+- name: Home
+  link: /
+- name: Team
+  link: /team/
+- name: GW-DB
+  link: /gwdb/
+- name: EOS
+  link: /eos/
+- name: Resources
+  link: /resources/
+- name: Viz
+  link: /viz/
+
+- name: News
+  link: /news/

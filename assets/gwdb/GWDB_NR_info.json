@@ -1,0 +1,194 @@
+{ "data": [
+{ "Class":"General Information",
+  "Parameter":"database_key",
+  "Description":"Unique identifier of the simulation, with nomenclature: Evolution_Code:Index:Resolution"
+},
+{ "Class":"General Information",
+  "Parameter":"simulation_name",
+  "Description":"Internal identifier for the simulation. Notation: EOS_massA_massB_spinA_spinB_initGW_resolution"
+},
+{ "Class":"General Information",
+  "Parameter":"reference_bibkeys",
+  "Description":"Inspire bibtex key for the publication corresponding to the simulation; to be cited if simulation is used during your analysis"
+},
+{ "Class":"General Information",
+  "Parameter":"simulation_type",
+  "Description":"Short description of the kind of simulation, e.g., GRHD = General Relativistic Hydrodynamics Simulation, GRLES = General Relativistic Large Eddy Simulation GRMHD = General Relativistic Magnetohydrodynamics Simulation"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_code",
+  "Description":"Code employed to compute the initial condition, e.g. SGRID, LORENE"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_type",
+  "Description":"Method used for describing the velocity field; options: Irrotational, CRV"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_mass",
+  "Description":"Total mass of the system"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_rest_mass",
+  "Description":"Total baryonic mass of the system"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_mass_ratio",
+  "Description":"Mass ratio of the system"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_ADM_mass",
+  "Description":"Total ADM-mass of the system"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_ADM_angularmomentum",
+  "Description":"Total ADM-angular momentum mass of the system"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_gw_frequency_Hz",
+  "Description":"Initial GW frequency of the (2,2)-mode stated in Hz"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_gw_frequency_Momega22",
+  "Description":"Initial dimensionless GW frequency of the (2,2)-mode"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_eos",
+  "Description":"Employed EOS"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_kappa2T",
+  "Description":"Tidal coupling constatant as defined in, e.g., Eq.(1) of Phys.Rev.Lett. 112 (2014) 201101"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_Lambda",
+  "Description":"Dimensionfull tidal deformability of the system, see e.g. Eq(1) of Phys.Rev.Lett. 119 (2017) no.16, 161101"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_eccentricity",
+  "Description":"Eccentricity of the system. Small eccentricities are measured from the proper distance oscillations between the two stars, large eccentricities are given by a 3PN expression; see Phys.Rev. D92 (2015) no.12, 124007 for details see"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_mass_starA",
+  "Description":"Gravitational mass of the star A"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_rest_mass_starA",
+  "Description":"Baryonic mass of the star A"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_spin_starA",
+  "Description":"Dimensionfull spin of star A given componentwise (x,y,z)"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_LoveNum_kell_starA",
+  "Description":"Love numbers for star A given l=2,3,4"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_Lambdaell_starA",
+  "Description":"Tidal deformability of star A given l=2,3,4"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_mass_starB",
+  "Description":"Gravitational mass of the star B"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_rest_mass_starB",
+  "Description":"Baryonic mass of the star B"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_spin_starB",
+  "Description":"Dimensionless spin of star B given componentwise (x,y,z)"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_LoveNum_kell_starB",
+  "Description":"Love numbers for star B given l=2,3,4"
+},
+{ "Class":"Initial Configurations",
+  "Parameter":"id_Lambdaell_starB",
+  "Description":"Tidal deformability of star B given l=2,3,4"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"evolution_code",
+  "Description":"Code employed to evolve the system; options: BAM or THC"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"grid_refinement_levels",
+  "Description":"Total number of refinement levels"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"grid_refinement_levels_moving",
+  "Description":"Number of adaptively moved refinement levels following the motion of the two stars"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"grid_refinement_levels_npoints",
+  "Description":"Number of points in the fixed refinement levels"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"grid_refinement_levels_moving_npoints",
+  "Description":"Number of points in the moving refinement boxes"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"grid_spacing_min",
+  "Description":"Minimal gridspacing in the refinement level covering each neutron star"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"grid_symmetries",
+  "Description":"Employed grid symmetry: full (full 3D grid), bitant (reflection symmetry accross orbital plane), quadrant (as bitant and pi-rotation symmetry along z-axis"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"grid_shells_radial_npoints",
+  "Description":"Number of radial points in the multi-patch shells (if employed)"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"grid_shells_angular_npoints",
+  "Description":"Number of angular points in the multi-patch shells (if employed)"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"grid_conservative_amr",
+  "Description":"Evolution with activated correction step during the Berger-Oliger time stepping to enforce mass conservation; see Phys.Rev. D91 (2015) no.12, 124041 for details"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"subgrid_model",
+  "Description":"Subgrid model: None, visL5, visL10, or visK"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"metric_scheme",
+  "Description":"Evolution system employed for the spacetime variables; BSSNOK or Z4c"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"metric_boundary_conditions",
+  "Description":"Employed boundary condition at physical boundary; Sommerfeld boundary condition (radiative) or constraint preserving boundary condition (background); see Phys.Rev. D83 (2011) 024025 for details"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"hydro_flux",
+  "Description":"Scheme for flux computation; Local Lax-Friedrichs (LLF), Roe flux, Harten-Lax-van Leer-Contact (HLLE)"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"hydro_reconstruction",
+  "Description":"High-resolution shock capturing flux limiter; see Phys.Rev. D94 (2016) no.6, 064062 , Mon.Not.Roy.Astron.Soc. 437 (2014) L46-L50 , Phys.Rev. D85 (2012) 104030 for details"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"hydro_atmosphere_level",
+  "Description":"Atmosphere level for the barotropic atmosphere; see e.g. Phys.Rev.D84:044012 (2011) for details"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"hydro_atmosphere_factor",
+  "Description":"Atmosphere factor multiplied to the atmosphere level to set all densities below the treshold to atmosphere, see e.g. Phys.Rev.D84:044012 (2011) for details."
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"number_of_orbits",
+  "Description":"Estimated number of orbits"
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"evolution_mol_scheme",
+  "Description":"Evolution scheme for time evolution."
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"eos_evolution_Gamma_thermal",
+  "Description":"Gamma value for thermal ideal gas component added to the zero-tempterature barotropic EOS."
+},
+{ "Class":"Dynamical Evolution",
+  "Parameter":"neutrino_scheme",
+  "Description":"Neutrino scheme: None, Leakage, or M0"
+}
+]}

@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="post">
+  <h1>{{ page.title }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%b %-d, %Y" }}</time>{% if page.author %}, {{ page.author }}{% endif %}{% if page.meta %}, {{ page.meta }}{% endif %}</p>
+  <div class="prose">
+  {{ content }}
+  </div>
+  {% if page.link %}
+  <p><a class="button" href="{{ page.link }}" target="_blank" rel="noopener">Read more</a></p>
+  {% endif %}
+  {% assign image_path = page.image | prepend: "/" %}
+  {% for file in site.static_files %}
+  {% if file.path == image_path %}
+  <img class="figure" src="{{ image_path | relative_url }}" alt="image-{{ page.title | escape }}">
+  {% endif %}
+  {% endfor %}
+</article>

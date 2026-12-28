@@ -1,0 +1,93 @@
+{"data": [{
+"name": "ALF2",
+"type": "pwp4",
+"README": "<a href=../../assets/eos/README_ALF2 > ALF2 </a>",
+"ref":"Read et al., Phys. Rev. D79 (2009) 124032",
+"rho135": [1.0343e-03],
+"M_max_TOV": [1.990920],  
+"Mb_max_TOV": [2.319515],
+"M_max_Rot": [2.510254],
+"Mb_max_Rot": [2.928461]
+   }, {
+"name": "ENG",
+"type": "pwp4",
+"README": "<a href=../../assets/eos/README_ENG > ENG </a>",
+"ref":"Read et al., Phys. Rev. D79 (2009) 124032",
+"rho135": [1.2343e-03],
+"M_max_TOV": [2.250520],  
+"Mb_max_TOV": [2.734237],
+"M_max_Rot": [2.759074],
+"Mb_max_Rot": [3.33214]
+   }, {
+"name": "H4",
+"type": "pwp4",
+"README": "<a href=../../assets/eos/README_H4 > H4 </a>",
+"ref":"Read et al., Phys. Rev. D79 (2009) 124032",
+"rho135": [8.9341e-04],
+"M_max_TOV": [2.028068],  
+"Mb_max_TOV": [2.332485],
+"M_max_Rot": [2.476984],
+"Mb_max_Rot": [2.855665]
+   }, {
+"name": "MPA1",
+"type": "pwp4",
+"README": "<a href=../../assets/eos/README_MPA1 > MPA1 </a>",
+"ref":"Read et al., Phys.Rev. D79 (2009) 124032",
+"rho135": [1.0700e-03],
+"M_max_TOV": [2.470327],  
+"Mb_max_TOV": [3.035605],
+"M_max_Rot": [3.065678],
+"Mb_max_Rot": [3.74128]
+    },{
+"name": "MS1",
+"type": "pwp4",
+"README": "<a href=../../assets/eos/README_MS1 > MS1 </a>",
+"ref":"Read et al., Phys.Rev. D79 (2009) 124032",
+"rho135": [6.7815e-04],
+"M_max_TOV": [2.769299],  
+"Mb_max_TOV": [3.348443],
+"M_max_Rot": [3.427183],
+"Mb_max_Rot": [4.127858]
+    },{
+"name": "MS1b",
+"type": "pwp4",
+"README": "<a href=../../assets/eos/README_MS1b > MS1b </a>",
+"ref":"Read et al., Phys.Rev. D79 (2009) 124032",
+"rho135": [2.4016e-04],
+"M_max_TOV": [2.762830],  
+"Mb_max_TOV": [3.353737],
+"M_max_Rot": [3.439019],
+"Mb_max_Rot": [4.155828]
+    },{
+"name": "2B",
+"type": "pwp4",
+"README": "<a href=../../assets/eos/README_2B > 2B </a>",
+"ref":"Read et al., Phys.Rev. D79 (2009) 124032",
+"rho135": [2.2397e-03],
+"M_max_TOV": [1.783269],  
+"Mb_max_TOV": [2.136538],
+"M_max_Rot": [2.162003],
+"Mb_max_Rot": [2.580824]
+    },{
+"name": "2H",
+"type": "pwp4",
+"README": "<a href=../../assets/eos/README_2H > 2H </a>",
+"ref":"Read et al., Phys.Rev. D79 (2009) 124032",
+"rho135": [6.0588e-04],
+"M_max_TOV": [2.834886],  
+"Mb_max_TOV": [3.409756],
+"M_max_Rot": [3.461828],
+"Mb_max_Rot": [4.145367]
+    },{
+"name": "SLy",
+"type": "pwp4",
+"README": "<a href=../../assets/eos/README_SLy > SLy </a>",
+"ref":"Read et al., Phys.Rev. D79 (2009) 124032",
+"rho135": [1.3892e-03],
+"M_max_TOV": [2.060435],  
+"Mb_max_TOV": [2.460850],
+"M_max_Rot": [2.507342],
+"Mb_max_Rot": [2.985524]
+    }]
+}
+
