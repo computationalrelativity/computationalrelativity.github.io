@@ -7,7 +7,7 @@ More visualizations can be found on our [YouTube channel](https://www.youtube.co
 
 ## Mergers with microphysics
 
-Merger simulations with microphysics.
+Merger simulations with finite temperature and neutrino transport.
 
 <div class="videos">
 {% for v in site.viz %}
@@ -87,6 +87,8 @@ A merger of two neutron stars with mass configuration corresponding to PSR J1829
 
 
 ## Scattering of compact objects
+
+Encounters of neutron stars in hyperbolic orbits.
 
 <div class="videos">
 {% for v in site.viz %}
