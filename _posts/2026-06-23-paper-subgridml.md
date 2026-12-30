@@ -4,11 +4,9 @@ author: S.Bernuzzi
 title: "Subgrid Modelling for Relativistic Magnetohydrodynamics with Machine Learning"
 categories: [Papers]
 tags: [NR, GRMHD]
-image: assets/images/paper/2602.18290.png
+image: assets/images/paper/2606.21659_fig3.png
 link: https://arxiv.org/abs/2606.21659
 ---
-
-
 
 Resolving the impact of magnetic field instabilities in triggering small scale turbulent flow and the associated rearrangement of the field is of critical importance in understanding multimessenger observables in binary neutron star mergers, and angular momentum transport in neutron stars and accretion disks. Direct simulation of these instabilities are unfeasible, however large-eddy simulations can incorporate the impact of this turbulence with a subgrid model.
 
