@@ -1,7 +1,7 @@
 ---
 layout: post
 author: A.Endrizzi
-title: Thermodynamics conditions of matter in the neutrino decoupling region in neutron star mergers
+title: "Thermodynamics conditions of matter in the neutrino decoupling region in neutron star mergers"
 categories: [Papers]
 tags: [BNS, Neutrinos, EOS]
 image: assets/images/paper/190804952.png
