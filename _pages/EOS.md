@@ -5,12 +5,12 @@ permalink: /eos/
 image: assets/images/eos/plot_eos.png
 ---
 
-Data and information on the equations of state (EOS) used in our simulations.
-
-<!--**TODO** check/Fix all links to EOS tables (those data are directly on the-->
-<!--  server, not in the website repo) and PWP README-->
-
 ![image-eos]({{site.baseurl}}/assets/images/eos/eos.png){:class="img-responsive"}
 
-{% include eos-tables.html %}
+EOS tables commonly used in our simulations can be downloaded from the [CompOSE repository](https://compose.obspm.fr/). To facilitate their use, we provide [PyCompOSE](https://github.com/computationalrelativity/PyCompOSE), a Python library for reading and manipulating EOS tables in CompOSE ASCII format.
+
+
+
+
+
 
