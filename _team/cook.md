@@ -1,7 +1,7 @@
 ---
 name: William Cook
-institute: Jena FSU 
+institute: University of Southampton 
 image: assets/images/team/cr_william.jpg
-text: William is a post-doctoral researcher. His research interests include but not limited to High Energy Black Hole Collisions in Higher Dimensions. His current work also includes development of the a new state-of-the-art numerical relativity code.
-link: www.physik.uni-jena.de/Fakult%C3%A4t/Mitarbeiter.html
+text: William Cook is a Royal Society University Research Fellow at the University of Southampton.
+link: https://www.southampton.ac.uk/people/67xcs8/doctor-william-cook
 ---
